@@ -7,7 +7,7 @@ const App = () => {
     <>
       <Christobel />
     </>
-  )
+  );
 }
 
 export default App;
