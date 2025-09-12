@@ -1,10 +1,10 @@
-
 import './App.css'
 import Christobel from './components/Christobel'
 
 function App() {
 
 
+const App = () => {
   return (
     <>
       <Christobel />
@@ -12,4 +12,4 @@ function App() {
   )
 }
 
-export default App
+export default App;
