@@ -1,12 +1,13 @@
-import "./App.css";
-import Aj from "./Components/Aj";
+import './App.css'
+import Christobel from './components/Christobel'
+
 
 const App = () => {
   return (
-    <div>
-      <Aj />
-    </div>
+    <>
+      <Christobel />
+    </>
   );
-};
+}
 
 export default App;
