@@ -1,8 +1,9 @@
 import './App.css'
+
 import Christobel from './components/Christobel'
 
 
-const App = () => {
+function App = () => {
   return (
     <>
       <Christobel />
