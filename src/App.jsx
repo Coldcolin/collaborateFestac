@@ -1,12 +1,14 @@
-import "./App.css";
-import Akeem from "./components/Akeem";
+import './App.css'
+import Christobel from './components/Christobel'
 
-function App() {
+
+const App = () => {
   return (
     <>
-      <Akeem />
+      <Christobel />
     </>
   );
 }
 
 export default App;
+
