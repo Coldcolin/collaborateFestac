@@ -1,12 +1,14 @@
-import React from "react";
-import Demola from "./components/Demola";
+import './App.css'
+import Christobel from './components/Christobel'
+
 
 const App = () => {
   return (
-    <div>
-      <Demola />
-    </div>
+    <>
+      <Christobel />
+    </>
   );
-};
+}
 
 export default App;
+
