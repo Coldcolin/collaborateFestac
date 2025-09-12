@@ -1,16 +1,12 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
-import Components from './components/Components'
+import Christobel from './components/Christobel'
 
-function App() {
-
+function App = () => {
   return (
     <>
-      <Components/>
+      <Christobel />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
