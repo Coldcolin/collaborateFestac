@@ -3,7 +3,7 @@ import React from 'react'
 const Colin = () => {
   return (
     <div>
-        <h1>I am Colin</h1>
+        <h1>I am Colin Decorce</h1>
     </div>
   )
 }
