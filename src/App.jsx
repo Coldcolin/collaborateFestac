@@ -1,12 +1,16 @@
-import React from "react";
-import Evans from "./components/Evans";
+import './App.css'
+import Christobel from './components/Christobel'
+
+function App() {
+
 
 const App = () => {
   return (
-    <div>
-      <Evans />
-    </div>
-  );
-};
+    <>
+      <Christobel />
+    </>
+  )
+}
 
 export default App;
+
