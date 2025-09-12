@@ -1,13 +1,16 @@
-import React from 'react'
-import Toyin from './components/Toyin'
+import './App.css'
+import Christobel from './components/Christobel'
+
+function App() {
+
 
 const App = () => {
   return (
-    <div>
-      <Toyin />
-    </div>
+    <>
+      <Christobel />
+    </>
   )
 }
 
-export default App
-git
+export default App;
+
