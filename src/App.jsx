@@ -1,14 +1,14 @@
-
-import Peter from './components/Peter'
 import './App.css'
+import Christobel from './components/Christobel'
 
-function App() {
 
+const App = () => {
   return (
     <>
-      <Peter />
+      <Christobel />
     </>
   )
 }
 
-export default App
+export default App;
+
